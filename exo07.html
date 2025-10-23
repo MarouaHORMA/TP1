@@ -1,0 +1,84 @@
+        <!DOCTYPE html>
+        <html lang="fr">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Document</title>
+        </head>
+        <body>
+            
+            <form >
+
+                <fieldset>
+                    <legend>Idetité</legend>
+                    <div>
+                    <label for="nom">Nom:</label>
+                    <br>
+                    <input type="text" id="nom " name="nom" required>
+                </div>
+                <br>
+                <div>
+                    <label for="prn">Pénom:</label>
+                    <br>
+                    <input type="text" id="prn " name="prn" required>
+                </div>
+                <br>
+                <div>
+                    <label for="date">date de naissance:</label>
+                    <br>
+                    <input type="date" id="date " name="date" min="1900-01-01" max="2025-10-23"  required>
+                </div>
+                </fieldset>
+                <fieldset>
+                    <legend>contact</legend>
+                    <div>
+                        <label for="nb">Téléphone:</label>
+                        <br>
+                        <input type="tel" id="nb" name=" nb" pattern="^0[5-7]\d{8}$" title="0[5-7]00000000"  required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="perso"> Site perso :</label>
+                        <br>
+                        <input type="url" id="perso" name="perso" placeholder="https://exemple.com"  >
+                    </div>
+                </fieldset>
+                <br>
+                <fieldset>
+                 <legend>Sécurité</legend>
+                 <div>
+                        <label for="pass"> Mot de passe:</label>
+                        <br>
+                        <input type="password" id="pass" name="pass" minlength="8" required>
+                    </div>
+                <div>
+                        <label for="passc"> Confirmer le mot de passe  :</label>
+                        <br>
+                        <input type="password" id="passc" name="passc" minlength="8" required>
+                    </div>
+
+                </fieldset>
+                <br>
+                <fieldset>
+                <legend>Préférences</legend>
+                <div>
+                        <label for="press"> S'aboner :</label>
+                        
+                        <input type="checkbox" id="press" name="press"  required>
+                    </div>
+                    <br>
+                <div>
+                        <label > Étudiant :</label>
+                        <input type="radio" id="rl" name="rl" >
+                        <label > Pro :</label>
+                        <input type="radio" id="rl" name="rl" >
+                    </div>
+
+                </fieldset>
+                <br>
+                <button>Créer le compte</button>
+            </form>
+
+            
+        </body>
+        </html>
